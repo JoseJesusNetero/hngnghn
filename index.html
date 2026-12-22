@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Duelo Yu-Gi-Oh!</title>
+</head>
+<body>
+  <!-- Placar de Vida -->
+  <div id="scoreboard">
+    <div id="opponent-lp">Oponente: 8000 LP</div>
+    <div id="message">Fase de Início</div>
+    <div id="player-lp">Você: 8000 LP</div>
+  </div>
+
+  <div id="game-container">
+    <!-- ÁREA DO OPONENTE (CIMA) -->
+    <div id="opponent-area" class="duel-area">
+      <div id="opponent-monsters" class="monster-zone"></div>
+      <div id="opponent-hand" class="hand"></div>
+    </div>
+
+    <!-- ÁREA DO JOGADOR (BAIXO) -->
+    <div id="player-area" class="duel-area">
+      <div id="player-hand" class="hand"></div>
+      <div id="player-monsters" class="monster-zone"></div>
+      
+      <div id="phase-controls">
+        <button id="btn-phase">Ir para Fase de Batalha</button>
+        <button id="btn-end-turn" disabled>Encerrar Turno</button>
+      </div>
+    </div>
+  </div>
+  
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

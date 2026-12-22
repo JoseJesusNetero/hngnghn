@@ -1,0 +1,18 @@
+{
+  "name": "meu-jogo-yugioh",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "ygoprodeck-api": "^0.1.0"
+  }
+}
